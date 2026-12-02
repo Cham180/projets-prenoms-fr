@@ -49,22 +49,23 @@ La synthèse détaillée des neuf règles, avec les problèmes, les conséquence
 
 Il faut avoir Python 3.10 ou une version plus récente installé sur l'ordinateur.
 
+Ouvrir un terminal dans le dossier du projet, puis exécuter les commandes suivantes.
+
 ```bash
-# 1. Créer et activer un environnement virtuel (facultatif mais conseillé)
-python -m venv .venv
+# Créer un environnement virtuel
+python3 -m venv .venv
 
-# Sur Windows
-.venv\Scripts\activate
-
-# Sur macOS / Linux
+# Activer l'environnement sur macOS / Linux
 source .venv/bin/activate
 
-# 2. Installer les dépendances
+# Installer les dépendances
 pip install -r requirements.txt
 
-# 3. Lancer l'application
-streamlit run app.py
+# Lancer le tableau de bord
+python3 -m streamlit run app.py
 ```
+
+L'application s'ouvre ensuite dans le navigateur. Une connexion Internet est nécessaire pour télécharger automatiquement les données de l'INSEE. Il est également possible d'importer manuellement le fichier CSV depuis le panneau latéral.
 
 L'application s'ouvre ensuite dans le navigateur. Une connexion Internet est nécessaire pour le téléchargement automatique des données. Sinon, télécharger le CSV national sur le site de l'INSEE et l'importer depuis le panneau latéral.
 
