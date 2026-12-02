@@ -67,8 +67,6 @@ python3 -m streamlit run app.py
 
 L'application s'ouvre ensuite dans le navigateur. Une connexion Internet est nécessaire pour télécharger automatiquement les données de l'INSEE. Il est également possible d'importer manuellement le fichier CSV depuis le panneau latéral.
 
-L'application s'ouvre ensuite dans le navigateur. Une connexion Internet est nécessaire pour le téléchargement automatique des données. Sinon, télécharger le CSV national sur le site de l'INSEE et l'importer depuis le panneau latéral.
-
 ## Résultats et interprétation
 
 Les résultats chiffrés doivent être relevés après exécution de l'application et choix des filtres. Ils ne sont pas inscrits à l'avance dans ce README afin de ne pas présenter des chiffres non vérifiés.
